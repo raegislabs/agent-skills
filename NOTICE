@@ -1,0 +1,8 @@
+agent-skills
+Copyright 2026 Raegis Labs
+
+These skills were written by other people and keep their own licence:
+
+plugins/everyday/skills/edit-humanizer
+  MIT, from blader/humanizer (LICENSE)
+  Licence file: plugins/everyday/skills/edit-humanizer/LICENSE, and in each of its packages

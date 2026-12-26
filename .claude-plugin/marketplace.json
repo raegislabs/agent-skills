@@ -1,0 +1,14 @@
+{
+  "name": "open-skills",
+  "description": "Open skills for Claude and other assistants, from Raegis Labs.",
+  "owner": {
+    "name": "Raegis Labs"
+  },
+  "plugins": [
+    {
+      "name": "everyday",
+      "source": "./plugins/everyday",
+      "description": "Two skills for everyday work. One turns meeting notes or a transcript into decisions, actions and open questions. The other removes AI writing patterns from text without changing what it says."
+    }
+  ]
+}

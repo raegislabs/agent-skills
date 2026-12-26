@@ -1,0 +1,9 @@
+{
+  "name": "everyday",
+  "displayName": "Everyday Skills",
+  "version": "1.0.0",
+  "description": "Two skills for everyday work. One turns meeting notes or a transcript into decisions, actions and open questions. The other removes AI writing patterns from text without changing what it says.",
+  "author": {
+    "name": "Raegis Labs"
+  }
+}
