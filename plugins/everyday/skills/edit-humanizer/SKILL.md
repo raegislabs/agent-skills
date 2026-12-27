@@ -49,7 +49,7 @@ Without a sample, take the voice from the kind of text. Blog posts, essays, opin
 
 ### What to return
 
-**Pasted text (default).** Return the draft, a short list of remaining patterns, and the final rewrite.
+**Pasted text (default).** Return the draft, a short list of remaining patterns, and the final rewrite. Then name each sentence or claim you cut, with the pattern that called for it, so the writer can put it back.
 
 **File mode.** When the user names a file, run the full process but write only the final text to the file. Change prose only. Keep code blocks, inline code, commands, paths, YAML metadata, data, and link targets unchanged. Then give the user a short summary.
 
@@ -272,7 +272,7 @@ The fact underneath is usually sound. Keep it and remove the dressing.
 **Before:**
 > Gallery 825 serves as LAAA's exhibition space for contemporary art. The gallery features four separate spaces and boasts over 3,000 square feet.
 **After:**
-> Gallery 825 is LAAA's exhibition space for contemporary art. The gallery has four rooms totaling 3,000 square feet.
+> Gallery 825 is LAAA's exhibition space for contemporary art. The gallery has four separate spaces and over 3,000 square feet.
 
 ## D. Formatting by rule
 
@@ -360,11 +360,11 @@ Remove these outright. Nothing here needs rewriting.
 **Before:**
 > This function was added to replace the previous approach of iterating through all items, which caused O(n²) performance.
 **After:**
-> This function uses a hash map for O(1) lookups, avoiding the O(n²) cost of naive iteration.
+> This function avoids the O(n²) cost of iterating through all items.
 **Before (method narration):**
 > The figures below are drawn from each vendor's published pricing; anything we could not confirm is flagged rather than guessed.
 **After:**
-> Prices are each vendor's published rate. Two vendors publish nothing; call them.
+> Prices are each vendor's published rate. A flag marks any we could not confirm.
 
 ## F. Writing for the wrong reader
 

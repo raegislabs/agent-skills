@@ -17,10 +17,18 @@ Actions
 
 Open questions
 - <question> (expected from: <name, or "not stated">)
+```
 
+When the notes give no title, date or names for the first two lines, write "not stated". Do not
+assume the meeting was today.
+
+Under the record, apart from it, goes a note for the sender only:
+
+```
 Could not determine
 - <what the sender should fill in>
 ```
 
 A follow-up message, when asked for, is the same content as short prose: decisions first, then
-each person's actions grouped under their name.
+each person's actions grouped under their name, then actions with no owner, then open questions.
+The note for the sender goes under the message, never in it.
